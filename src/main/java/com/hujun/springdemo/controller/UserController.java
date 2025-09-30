@@ -9,8 +9,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
-
 @RestController // 接口方法返回对象  转换为json 文本
 @RequestMapping("/user")  // 添加自定义路径
 public class UserController {
